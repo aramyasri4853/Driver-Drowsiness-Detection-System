@@ -7,7 +7,7 @@ import cv2
 
 # Initialize mixer
 mixer.init()
-mixer.music.load("music.mp3")
+mixer.music.load("music.wav")
 
 # Eye Aspect Ratio function
 def eye_aspect_ratio(eye):
